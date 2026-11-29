@@ -1,22 +1,27 @@
-import { Route, Routes } from "react-router";
-import Home from "./pages/Home";
-import Login from "./pages/Login";
-import Registration from "./pages/Registration";
-import Profile from "./pages/Profile";
-import NotFound from "./pages/NotFound";
-import PrivateRoute from "./routes/PrivateRoute";
-export default function App() {
+import {Routes, Route} from 'react-router-dom';
+import HomePage from './pages/HomePage';
+import LoginPage from './pages/LoginPage';
+import NotFoundPage from './pages/NotFoundPage';
+import ProfilePage from './pages/ProfilePage';
+import RegistrationPage from './pages/RegistrationPage';
+
+import PrivateRoutes from './routes/PrivateRoutes';
+
+function App() {
+
   return (
     <>
       <Routes>
-        <Route element={<PrivateRoute />}>
-          <Route element={<Home />} path="/" />
-          <Route element={<Profile />} path="/profile" />
+        <Route element={<PrivateRoutes />}>
+          <Route element={<HomePage />} path="/" exact />
+          <Route element={<ProfilePage />} path="/me" />
         </Route>
-        <Route element={<Login />} path="/login" />
-        <Route element={<Registration />} path="/register" />
-        <Route element={<NotFound />} path="*" />
+        <Route element={<LoginPage />} path="/login" />
+        <Route element={<RegistrationPage />} path="/register" />
+        <Route element={<NotFoundPage />} path="*" />
       </Routes>
     </>
-  );
+  )
 }
+
+export default App

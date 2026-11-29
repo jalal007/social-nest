@@ -35,7 +35,7 @@ export default function Home() {
                   alt="avatar"
                 />
                 <div>
-                  <h6 className="text-lg lg:text-xl">Sumit Saha</h6>
+                  <h6 className="text-lg lg:text-xl">Abdullah</h6>
                   <div className="flex items-center gap-1.5">
                     <img src="./assets/icons/time.svg" alt="time" />
                     <span className="text-sm text-gray-400 lg:text-base">
@@ -135,7 +135,7 @@ export default function Home() {
                   <div>
                     <div className="flex gap-1 text-xs lg:text-sm">
                       <span>Tapas Adhikari: </span>
-                      <span>Great Sumit Saha dada ❤</span>
+                      <span>Great Abdullah  ❤</span>
                     </div>
                   </div>
                 </div>
@@ -148,8 +148,8 @@ export default function Home() {
                   />
                   <div>
                     <div className="flex gap-1 text-xs lg:text-sm">
-                      <span>Sumit Saha: </span>
-                      <span>Great Sumit Saha dada ❤</span>
+                      <span>Abdullah: </span>
+                      <span>Great Abdullah  ❤</span>
                     </div>
                   </div>
                 </div>
@@ -166,7 +166,7 @@ export default function Home() {
                   alt="avatar"
                 />
                 <div>
-                  <h6 className="text-lg lg:text-xl">Sumit Saha</h6>
+                  <h6 className="text-lg lg:text-xl">Abdullah</h6>
                   <div className="flex items-center gap-1.5">
                     <img src="./assets/icons/time.svg" alt="time" />
                     <span className="text-sm text-gray-400 lg:text-base">
@@ -256,7 +256,7 @@ export default function Home() {
                   <div>
                     <div className="flex gap-1 text-xs lg:text-sm">
                       <span>Tapas Adhikari: </span>
-                      <span>Great Sumit Saha dada ❤</span>
+                      <span>Great Abdullah  ❤</span>
                     </div>
                   </div>
                 </div>
@@ -269,8 +269,8 @@ export default function Home() {
                   />
                   <div>
                     <div className="flex gap-1 text-xs lg:text-sm">
-                      <span>Sumit Saha: </span>
-                      <span>Great Sumit Saha dada ❤</span>
+                      <span>Abdullah: </span>
+                      <span>Great Abdullah  ❤</span>
                     </div>
                   </div>
                 </div>

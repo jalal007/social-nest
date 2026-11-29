@@ -1,15 +1,20 @@
-import { useNavigate } from "react-router";
+import LogoutIcon from "../../assets/icons/logout.svg";
+import { useNavigate } from "react-router-dom";
 import { useAuth } from "../../hooks/useAuth";
-export default function Logout() {
+
+const Logout = () => {
   const navigate = useNavigate();
-  const { setAuth } = useAuth();
+  const {setAuth} = useAuth();
   const handleLogout = () => {
     setAuth({});
     navigate("/login");
-  };
+  }
+
   return (
     <button className="icon-btn" onClick={handleLogout}>
-      <img src="./assets/icons/logout.svg" alt="Logout" />
+        <img src={LogoutIcon} alt="Logout" />
     </button>
-  );
+  )
 }
+
+export default Logout

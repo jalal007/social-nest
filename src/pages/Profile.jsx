@@ -8,7 +8,7 @@ export default function Profile() {
               <img
                 className="max-w-full"
                 src="./assets/images/avatars/avatar_1.png"
-                alt="sumit saha"
+                alt="Abdullah"
               />
 
               <button className="flex-center absolute bottom-4 right-4 h-7 w-7 rounded-full bg-black/50 hover:bg-black/80">
@@ -18,7 +18,7 @@ export default function Profile() {
 
             <div>
               <h3 className="text-2xl font-semibold text-white lg:text-[28px]">
-                Sumit Saha
+                Abdullah
               </h3>
               <p className="leading-[231%] lg:text-lg">sumitsaha@gmail.com</p>
             </div>
@@ -54,7 +54,7 @@ export default function Profile() {
                   alt="avatar"
                 />
                 <div>
-                  <h6 className="text-lg lg:text-xl">Sumit Saha</h6>
+                  <h6 className="text-lg lg:text-xl">Abdullah</h6>
                   <div className="flex items-center gap-1.5">
                     <img src="./assets/icons/time.svg" alt="time" />
                     <span className="text-sm text-gray-400 lg:text-base">
@@ -154,7 +154,7 @@ export default function Profile() {
                   <div>
                     <div className="flex gap-1 text-xs lg:text-sm">
                       <span>Tapas Adhikari: </span>
-                      <span>Great Sumit Saha dada ❤</span>
+                      <span>Great Abdullah ❤</span>
                     </div>
                   </div>
                 </div>
@@ -167,8 +167,8 @@ export default function Profile() {
                   />
                   <div>
                     <div className="flex gap-1 text-xs lg:text-sm">
-                      <span>Sumit Saha: </span>
-                      <span>Great Sumit Saha dada ❤</span>
+                      <span>Abdullah: </span>
+                      <span>Great Abdullah ❤</span>
                     </div>
                   </div>
                 </div>
@@ -185,7 +185,7 @@ export default function Profile() {
                   alt="avatar"
                 />
                 <div>
-                  <h6 className="text-lg lg:text-xl">Sumit Saha</h6>
+                  <h6 className="text-lg lg:text-xl">Abdullah</h6>
                   <div className="flex items-center gap-1.5">
                     <img src="./assets/icons/time.svg" alt="time" />
                     <span className="text-sm text-gray-400 lg:text-base">
@@ -275,7 +275,7 @@ export default function Profile() {
                   <div>
                     <div className="flex gap-1 text-xs lg:text-sm">
                       <span>Tapas Adhikari: </span>
-                      <span>Great Sumit Saha dada ❤</span>
+                      <span>Great Abdullah ❤</span>
                     </div>
                   </div>
                 </div>
@@ -288,8 +288,8 @@ export default function Profile() {
                   />
                   <div>
                     <div className="flex gap-1 text-xs lg:text-sm">
-                      <span>Sumit Saha: </span>
-                      <span>Great Sumit Saha dada ❤</span>
+                      <span>Abdullah: </span>
+                      <span>Great Abdullah ❤</span>
                     </div>
                   </div>
                 </div>
