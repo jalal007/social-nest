@@ -1,6 +1,6 @@
-import HomeIcon from "../../assets/icons/home.svg";
-import Notification from "../../assets/icons/notification.svg";
-import Logo from "../../assets/images/logo.svg";
+import HomeIcon from "/assets/icons/home.svg";
+import Notification from "/assets/icons/notification.svg";
+import Logo from "/assets/images/logo.svg";
 import Logout from "../auth/Logout";
 
 import { useAuth } from "../../hooks/useAuth";

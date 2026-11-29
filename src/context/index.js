@@ -1,3 +1,7 @@
 import { createContext } from "react";
+
 const AuthContext = createContext();
-export { AuthContext };
+const ProfileContext = createContext();
+const PostContext = createContext();
+
+export { AuthContext, PostContext, ProfileContext };
